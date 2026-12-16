@@ -1,0 +1,384 @@
+/* ==========================================================================
+   Luxury Date Picker - Salon Moods Haute Coiffure Design System
+   ========================================================================== */
+
+/* Container */
+.luxury-datepicker-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.luxury-datepicker-wrapper.inline {
+  display: block;
+}
+
+/* Standard Input Trigger */
+.luxury-datepicker-input-group {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  background: #111116;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 8px;
+  transition: all 0.25s ease;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.luxury-datepicker-input-group:hover {
+  border-color: rgba(212, 175, 55, 0.7);
+  box-shadow: 0 0 12px rgba(212, 175, 55, 0.15);
+}
+
+.luxury-datepicker-input-group.active,
+.luxury-datepicker-input-group:focus-within {
+  border-color: #d4af37;
+  box-shadow: 0 0 16px rgba(212, 175, 55, 0.3);
+}
+
+.luxury-datepicker-input-group.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.luxury-datepicker-icon-left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+  color: #d4af37;
+  font-size: 1rem;
+}
+
+.luxury-datepicker-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #f5f5f7;
+  font-family: inherit;
+  font-size: 0.92rem;
+  padding: 10px 8px 10px 0;
+  outline: none;
+  cursor: pointer;
+}
+
+.luxury-datepicker-input::placeholder {
+  color: #7a7a8c;
+}
+
+.luxury-datepicker-actions {
+  display: flex;
+  align-items: center;
+  padding-right: 12px;
+  gap: 6px;
+}
+
+.luxury-datepicker-clear-btn {
+  background: transparent;
+  border: none;
+  color: #8c8c9e;
+  font-size: 0.9rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.luxury-datepicker-clear-btn:hover {
+  color: #ff6b6b;
+}
+
+/* Icon-Only Variant (for header buttons) */
+.luxury-datepicker-trigger-icon {
+  background: transparent;
+  border: none;
+  color: inherit;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Chip Variant (e.g. "Pick Any Date") */
+.luxury-datepicker-trigger-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 50px;
+  background: #181820;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  color: #edd177;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.luxury-datepicker-trigger-chip:hover,
+.luxury-datepicker-trigger-chip.active {
+  background: rgba(212, 175, 55, 0.15);
+  border-color: #d4af37;
+  color: #fff;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+  transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   Calendar Dropdown Popover
+   ========================================================================== */
+.luxury-calendar-popover {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 1050;
+  width: 330px;
+  background: #121217;
+  background: linear-gradient(180deg, #181820 0%, #101015 100%);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: 14px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.85), 0 0 25px rgba(212, 175, 55, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 16px;
+  user-select: none;
+  animation: luxuryCalendarFadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luxury-calendar-popover.align-right {
+  left: auto;
+  right: 0;
+}
+
+@keyframes luxuryCalendarFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Calendar Header */
+.luxury-calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.luxury-calendar-title-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.luxury-calendar-month-select,
+.luxury-calendar-year-select {
+  background: #1c1c24;
+  color: #edd177;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 6px;
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 4px 8px;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.luxury-calendar-month-select:hover,
+.luxury-calendar-year-select:hover,
+.luxury-calendar-month-select:focus,
+.luxury-calendar-year-select:focus {
+  border-color: #d4af37;
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
+}
+
+.luxury-calendar-nav-btn {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #1c1c24;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  color: #edd177;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.luxury-calendar-nav-btn:hover:not(:disabled) {
+  background: rgba(212, 175, 55, 0.2);
+  border-color: #d4af37;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.luxury-calendar-nav-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* Weekday Row */
+.luxury-calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.luxury-calendar-weekday {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #c8aa6e;
+  text-transform: uppercase;
+  padding: 4px 0;
+}
+
+/* Days Grid */
+.luxury-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.luxury-calendar-day {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  color: #e2e2ec;
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.18s ease;
+  padding: 0;
+}
+
+.luxury-calendar-day:hover:not(.disabled):not(.selected) {
+  background: rgba(212, 175, 55, 0.18);
+  border-color: rgba(212, 175, 55, 0.5);
+  color: #fff;
+  transform: scale(1.06);
+}
+
+/* Overflow days (prev / next month) */
+.luxury-calendar-day.overflow {
+  color: #4a4a58;
+}
+
+.luxury-calendar-day.overflow:hover:not(.disabled) {
+  color: #8c8c9e;
+}
+
+/* Today indicator */
+.luxury-calendar-day.today::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #d4af37;
+  box-shadow: 0 0 6px #d4af37;
+}
+
+.luxury-calendar-day.today:not(.selected) {
+  border-color: rgba(212, 175, 55, 0.35);
+  color: #edd177;
+}
+
+/* Selected Date */
+.luxury-calendar-day.selected {
+  background: linear-gradient(135deg, #d4af37 0%, #caa034 100%) !important;
+  color: #0d0d10 !important;
+  font-weight: 700 !important;
+  border-color: #edd177 !important;
+  box-shadow: 0 0 14px rgba(212, 175, 55, 0.55);
+  transform: scale(1.04);
+}
+
+.luxury-calendar-day.selected::after {
+  background: #0d0d10;
+}
+
+/* Disabled Date (Past or out-of-range) */
+.luxury-calendar-day.disabled {
+  color: #353542 !important;
+  background: transparent !important;
+  cursor: not-allowed;
+  pointer-events: none;
+  text-decoration: line-through;
+  opacity: 0.45;
+}
+
+/* Calendar Footer */
+.luxury-calendar-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.luxury-calendar-quick-btn {
+  background: transparent;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  border-radius: 6px;
+  color: #edd177;
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 4px 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.luxury-calendar-quick-btn:hover:not(:disabled) {
+  background: rgba(212, 175, 55, 0.2);
+  border-color: #d4af37;
+  color: #fff;
+}
+
+.luxury-calendar-quick-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.luxury-calendar-close-btn {
+  background: #1c1c24;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  color: #c4c4d4;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.luxury-calendar-close-btn:hover {
+  background: #252532;
+  color: #fff;
+}

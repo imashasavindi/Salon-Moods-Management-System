@@ -1,0 +1,835 @@
+/* ==========================================================================
+   Salon Moods - Luxury Client Reservations Styles
+   Matching Haute Coiffure luxury aesthetic with dark mode and gold accents
+   ========================================================================== */
+
+.reservations-page-wrapper {
+  background-color: #0c0c0c;
+  min-height: 100vh;
+  color: #f5f5f7;
+  padding: 36px 16px 120px;
+  font-family: var(--font-sans, 'Montserrat', sans-serif);
+}
+
+.reservations-container {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* --- Header Section --- */
+.reservations-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.reservations-header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.btn-circle-action {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #181818;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #d4af37;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-decoration: none;
+}
+
+.btn-circle-action:hover {
+  background: #242424;
+  border-color: #d4af37;
+  color: #ecc86a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.25);
+}
+
+.header-brand-eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #c5a059;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.header-main-title {
+  font-family: var(--font-serif, 'Playfair Display', Georgia, serif);
+  font-size: 2.1rem;
+  color: #ffffff;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  margin: 0;
+}
+
+/* --- Segmented Control (Pills Toggle) --- */
+.reservations-tabs-container {
+  background: #161616;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 9999px;
+  padding: 4px;
+  display: flex;
+  gap: 4px;
+  margin-bottom: 32px;
+}
+
+.reservations-tab-btn {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 12px 20px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #8e8e93;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.reservations-tab-btn:hover {
+  color: #ffffff;
+}
+
+.reservations-tab-btn.active {
+  background: linear-gradient(135deg, #ecc86a 0%, #d4af37 50%, #c5a059 100%);
+  color: #121212;
+  font-weight: 700;
+  box-shadow: 0 4px 18px rgba(212, 175, 55, 0.35);
+}
+
+/* --- Luxury Reservation Cards --- */
+.booking-card {
+  background: #151515;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 28px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.55);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.booking-card:hover {
+  border-color: rgba(212, 175, 55, 0.35);
+  box-shadow: 0 16px 45px rgba(0, 0, 0, 0.7);
+  transform: translateY(-2px);
+}
+
+/* Hero Banner */
+.card-hero-banner {
+  position: relative;
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.card-hero-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.15) 0%, rgba(21, 21, 21, 0.6) 65%, #151515 100%);
+}
+
+.suite-pill-badge {
+  position: absolute;
+  bottom: 16px;
+  left: 24px;
+  background: rgba(18, 18, 18, 0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  color: #ecc86a;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  z-index: 2;
+}
+
+.status-pill-badge {
+  position: absolute;
+  top: 16px;
+  right: 24px;
+  background: rgba(18, 18, 18, 0.9);
+  backdrop-filter: blur(10px);
+  padding: 6px 14px;
+  border-radius: 9999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  z-index: 2;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Confirmed */
+.status-pill-badge.confirmed {
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  color: #ecc86a;
+}
+.status-pill-badge.confirmed .status-dot {
+  background-color: #ecc86a;
+  box-shadow: 0 0 8px #ecc86a;
+}
+
+/* Pending */
+.status-pill-badge.pending {
+  border: 1px solid rgba(255, 193, 7, 0.45);
+  color: #ffc107;
+}
+.status-pill-badge.pending .status-dot {
+  background-color: #ffc107;
+  box-shadow: 0 0 8px #ffc107;
+}
+
+/* Completed */
+.status-pill-badge.completed {
+  border: 1px solid rgba(40, 167, 69, 0.45);
+  color: #4ade80;
+}
+.status-pill-badge.completed .status-dot {
+  background-color: #4ade80;
+}
+
+/* Cancelled */
+.status-pill-badge.cancelled {
+  border: 1px solid rgba(220, 53, 69, 0.45);
+  color: #f87171;
+}
+.status-pill-badge.cancelled .status-dot {
+  background-color: #f87171;
+}
+
+/* Card Content Area */
+.card-content-body {
+  padding: 24px 28px 26px;
+}
+
+.card-service-title {
+  font-family: var(--font-serif, 'Playfair Display', Georgia, serif);
+  font-size: 1.65rem;
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  margin-bottom: 8px;
+  line-height: 1.25;
+}
+
+.card-datetime-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #b0b0b0;
+  font-size: 0.88rem;
+  margin-bottom: 20px;
+}
+
+.card-datetime-row i {
+  color: #d4af37;
+  font-size: 1rem;
+}
+
+/* Stylist & Price Row */
+.stylist-price-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  margin-bottom: 18px;
+}
+
+.stylist-info-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.stylist-avatar-monogram {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  color: #ecc86a;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stylist-name-title {
+  display: flex;
+  flex-direction: column;
+}
+
+.stylist-name {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.stylist-specialization {
+  color: #c5a059;
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: 2px;
+  font-weight: 500;
+}
+
+.pricing-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.price-value {
+  font-family: var(--font-serif, 'Playfair Display', Georgia, serif);
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #ecc86a;
+  line-height: 1.1;
+}
+
+.price-subtitle {
+  color: #7e7e7e;
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-top: 3px;
+}
+
+/* Perk Notice */
+.perk-policy-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #8e8e93;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  margin-bottom: 22px;
+}
+
+.perk-policy-notice i {
+  color: #ecc86a;
+  font-size: 0.95rem;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+/* Action Buttons */
+.action-buttons-container {
+  display: flex;
+  gap: 14px;
+}
+
+.btn-card-cancel {
+  flex: 1;
+  background: #222222;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #c8c8c8;
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn-card-cancel:hover {
+  background: #2d1818;
+  border-color: #ef4444;
+  color: #f87171;
+}
+
+.btn-card-reschedule {
+  flex: 1;
+  background: linear-gradient(135deg, #ecc86a 0%, #d4af37 50%, #b88e28 100%);
+  border: none;
+  color: #111111;
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 16px rgba(212, 175, 55, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn-card-reschedule:hover {
+  filter: brightness(1.12);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+}
+
+.btn-card-book-again {
+  flex: 1;
+  background: rgba(212, 175, 55, 0.15);
+  border: 1px solid #d4af37;
+  color: #ecc86a;
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-card-book-again:hover {
+  background: #d4af37;
+  color: #121212;
+}
+
+/* Empty State */
+.empty-reservations-box {
+  background: #151515;
+  border: 1px dashed rgba(212, 175, 55, 0.25);
+  border-radius: 20px;
+  padding: 60px 24px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.empty-icon-gold {
+  font-size: 3rem;
+  color: #d4af37;
+  margin-bottom: 16px;
+}
+
+.empty-title {
+  font-family: var(--font-serif, 'Playfair Display', Georgia, serif);
+  font-size: 1.7rem;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.empty-description {
+  color: #8e8e93;
+  font-size: 0.92rem;
+  max-width: 440px;
+  margin: 0 auto 24px;
+}
+
+/* Modal Luxury Styling */
+.modal-luxury-dark .modal-content {
+  background-color: #161616;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 18px;
+  color: #f5f5f7;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85);
+}
+
+.modal-luxury-dark .modal-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 20px 24px;
+}
+
+.modal-luxury-dark .modal-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 16px 24px;
+}
+
+.slot-selection-pill {
+  padding: 9px 15px;
+  border-radius: 8px;
+  background: #202020;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #e5e5e5;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.slot-selection-pill:hover {
+  border-color: #d4af37;
+  color: #ecc86a;
+}
+
+.slot-selection-pill.selected {
+  background: linear-gradient(135deg, #ecc86a 0%, #d4af37 100%);
+  color: #121212;
+  border-color: #ecc86a;
+  font-weight: 700;
+}
+
+/* Bottom Nav Bar matching reference screenshot */
+.luxury-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(12, 12, 12, 0.95);
+  backdrop-filter: blur(14px);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0 14px;
+  z-index: 1040;
+}
+
+.bottom-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: #71717a;
+  text-decoration: none;
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.bottom-nav-item i {
+  font-size: 1.15rem;
+}
+
+.bottom-nav-item:hover,
+.bottom-nav-item.active {
+  color: #ecc86a;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .header-main-title {
+    font-size: 1.6rem;
+  }
+  .card-hero-banner {
+    height: 140px;
+  }
+  .card-content-body {
+    padding: 18px 18px 20px;
+  }
+  .card-service-title {
+    font-size: 1.35rem;
+  }
+  .action-buttons-container {
+    flex-direction: column;
+  }
+}
+
+/* ==========================================================================
+   Luxury Appointment Reminder Banner & Action Elements
+   ========================================================================== */
+.luxury-reminder-banner {
+  background: linear-gradient(135deg, rgba(32, 27, 16, 0.95) 0%, rgba(18, 18, 18, 0.98) 60%, rgba(28, 24, 15, 0.95) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: 16px;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.5), 0 0 24px rgba(212, 175, 55, 0.12);
+  padding: 22px 26px;
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(12px);
+}
+
+.luxury-reminder-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #d4af37, #ecc86a, transparent);
+}
+
+.reminder-banner-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.reminder-badge-container {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 150px;
+}
+
+.reminder-urgency-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  border-radius: 9999px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.pill-today {
+  background: linear-gradient(135deg, #f43f5e 0%, #be123c 100%);
+  color: #ffffff;
+}
+
+.pill-tomorrow {
+  background: linear-gradient(135deg, #ecc86a 0%, #d4af37 100%);
+  color: #121212;
+}
+
+.pulse-indicator {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  display: inline-block;
+  animation: pulseIndicator 1.5s infinite;
+}
+
+@keyframes pulseIndicator {
+  0% { transform: scale(0.9); opacity: 0.9; }
+  50% { transform: scale(1.4); opacity: 0.4; }
+  100% { transform: scale(0.9); opacity: 0.9; }
+}
+
+.reminder-atelier-tag {
+  font-size: 0.74rem;
+  color: #a1a1aa;
+}
+
+.reminder-details-container {
+  flex: 1;
+  min-width: 260px;
+}
+
+.reminder-eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #c5a059;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.reminder-service-name {
+  font-family: var(--font-serif, 'Playfair Display', Georgia, serif);
+  font-size: 1.35rem;
+  color: #ffffff;
+  margin: 0 0 6px 0;
+  letter-spacing: 0.02em;
+}
+
+.reminder-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: #d4d4d8;
+  flex-wrap: wrap;
+}
+
+.reminder-meta-item strong {
+  color: #f4f4f5;
+}
+
+.reminder-separator {
+  color: #52525b;
+}
+
+.reminder-actions-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-reminder-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: 1px solid transparent;
+}
+
+.btn-calendar {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.15);
+  color: #f4f4f5;
+}
+
+.btn-calendar:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #ecc86a;
+  color: #ecc86a;
+  transform: translateY(-1px);
+}
+
+.btn-send-reminder {
+  background: linear-gradient(135deg, #ecc86a 0%, #d4af37 100%);
+  color: #121212;
+  box-shadow: 0 4px 14px rgba(212, 175, 55, 0.3);
+}
+
+.btn-send-reminder:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(212, 175, 55, 0.45);
+}
+
+.btn-dismiss-reminder {
+  background: transparent;
+  border: none;
+  color: #71717a;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+}
+
+.btn-dismiss-reminder:hover {
+  color: #ffffff;
+}
+
+/* Card Buttons for Reminders */
+.btn-card-reminder {
+  flex: 1;
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  color: #ecc86a;
+  padding: 12px 10px;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn-card-reminder:hover {
+  background: rgba(212, 175, 55, 0.25);
+  border-color: #d4af37;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.btn-card-calendar {
+  flex: 1;
+  background: #181818;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #d4d4d8;
+  padding: 12px 10px;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-decoration: none;
+}
+
+.btn-card-calendar:hover {
+  background: #242424;
+  border-color: #ecc86a;
+  color: #ecc86a;
+  transform: translateY(-1px);
+}
+
+/* Modal Luxury Styling */
+.luxury-reminder-modal .modal-content {
+  background-color: #141414;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+}
+
+.btn-outline-gold {
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  color: #ecc86a;
+  background: transparent;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-gold:hover,
+.btn-outline-gold.active {
+  background: #d4af37;
+  color: #121212;
+  border-color: #d4af37;
+  font-weight: 600;
+}
+
+.btn-luxury-gold {
+  background: linear-gradient(135deg, #ecc86a 0%, #d4af37 100%);
+  color: #121212;
+  border: none;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-luxury-gold:hover {
+  filter: brightness(1.1);
+  color: #000;
+}
+

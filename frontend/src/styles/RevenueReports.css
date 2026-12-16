@@ -1,0 +1,1090 @@
+/* ==========================================================================
+   Salon Moods - Executive Revenue & Performance Ledger Styles
+   Classic Haute Coiffure Financial Intelligence with High Readability
+   ========================================================================== */
+
+.revenue-layout-root {
+  display: flex;
+  min-height: 100vh;
+  background-color: #0b0b0e;
+  color: #f3f3f6;
+  font-family: 'Inter', 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   Left Navigation Sidebar (Matching Executive Admin Portal)
+   ========================================================================== */
+.revenue-sidebar {
+  width: 260px;
+  background-color: #111115;
+  border-right: 1px solid rgba(255, 255, 255, 0.07);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  z-index: 100;
+}
+
+.revenue-sidebar-header {
+  padding: 24px 20px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.revenue-brand-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.revenue-brand-icon-box {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #22222a, #16161c);
+  border: 1px solid rgba(229, 182, 66, 0.35);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f0cc68;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.revenue-brand-text h2 {
+  font-family: var(--font-serif, 'Cormorant Garamond', 'Playfair Display', Georgia, serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: 0.04em;
+}
+
+.revenue-brand-badge {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e5b642;
+}
+
+/* Concierge Mode Dropdown */
+.revenue-branch-select-box {
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.revenue-branch-select-wrap {
+  background: #191920;
+  border: 1px solid rgba(229, 182, 66, 0.2);
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.revenue-branch-select-wrap i {
+  color: #e5b642;
+  font-size: 0.95rem;
+}
+
+.revenue-branch-label {
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #8e8e93;
+  line-height: 1.2;
+}
+
+.revenue-branch-name {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Navigation Links */
+.revenue-sidebar-nav {
+  padding: 18px 12px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.revenue-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 16px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9d9da4;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.revenue-nav-item i {
+  font-size: 1.1rem;
+  width: 20px;
+  text-align: center;
+}
+
+.revenue-nav-item:hover {
+  background-color: #191922;
+  color: #ffffff;
+}
+
+.revenue-nav-item.active {
+  background: linear-gradient(135deg, #f0cc68 0%, #e5b642 100%);
+  color: #121214;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(229, 182, 66, 0.25);
+}
+
+.revenue-nav-item.active i {
+  color: #121214;
+}
+
+/* Sidebar Footer (Profile) */
+.revenue-sidebar-footer {
+  padding: 16px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  background-color: #0e0e12;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.revenue-director-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.revenue-director-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #252530;
+  border: 1px solid rgba(229, 182, 66, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f0cc68;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.revenue-director-text h4 {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
+
+.revenue-director-text span {
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #e5b642;
+}
+
+.btn-revenue-logout {
+  background: none;
+  border: none;
+  color: #71717a;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 4px;
+  transition: color 0.2s ease;
+}
+
+.btn-revenue-logout:hover {
+  color: #fda4af;
+}
+
+/* ==========================================================================
+   Main Content Area
+   ========================================================================== */
+.revenue-main-viewport {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+/* Top Action Bar */
+.revenue-topbar {
+  height: 68px;
+  background-color: #111115;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 90;
+}
+
+.revenue-topbar-search {
+  flex: 1;
+  max-width: 480px;
+  background: #181820;
+  border: 1px solid #282834;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  height: 42px;
+  transition: all 0.2s ease;
+}
+
+.revenue-topbar-search:focus-within {
+  border-color: #e5b642;
+  box-shadow: 0 0 0 3px rgba(229, 182, 66, 0.12);
+}
+
+.revenue-topbar-search i {
+  color: #71717a;
+  margin-right: 10px;
+  font-size: 0.95rem;
+}
+
+.revenue-topbar-search input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #f5f5f7;
+  font-size: 0.85rem;
+  width: 100%;
+}
+
+.revenue-topbar-search input::placeholder {
+  color: #63636b;
+}
+
+.revenue-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.revenue-date-badge {
+  background: #181820;
+  border: 1px solid #282834;
+  color: #d1d1d6;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.revenue-date-badge i {
+  color: #e5b642;
+}
+
+.revenue-icon-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  background: #181820;
+  border: 1px solid #282834;
+  color: #a1a1aa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.revenue-icon-btn:hover {
+  background: #22222c;
+  color: #ffffff;
+  border-color: rgba(229, 182, 66, 0.3);
+}
+
+.revenue-icon-badge-dot {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 6px;
+  height: 6px;
+  background-color: #e5b642;
+  border-radius: 50%;
+}
+
+.revenue-badge-pill {
+  background: #181820;
+  border: 1px solid rgba(229, 182, 66, 0.3);
+  color: #f0cc68;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ==========================================================================
+   Dashboard Canvas
+   ========================================================================== */
+.revenue-canvas {
+  padding: 32px;
+}
+
+/* Executive Header */
+.revenue-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.revenue-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #c5a059;
+  margin-bottom: 4px;
+}
+
+.revenue-title {
+  font-family: var(--font-serif, 'Cormorant Garamond', 'Playfair Display', Georgia, serif);
+  font-size: 2.3rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin: 0 0 4px;
+  letter-spacing: 0.02em;
+}
+
+.revenue-title em {
+  font-style: italic;
+  color: #f0cc68;
+}
+
+.revenue-subtitle {
+  font-size: 0.82rem;
+  color: #8e8e93;
+  margin: 0;
+  max-width: 620px;
+}
+
+.revenue-actions-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-revenue-glass {
+  background: #181820;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #d1d1d6;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.btn-revenue-glass:hover {
+  background: #22222c;
+  color: #ffffff;
+  border-color: rgba(229, 182, 66, 0.3);
+}
+
+.btn-revenue-primary-gold {
+  background: linear-gradient(135deg, #f0cc68 0%, #e5b642 100%);
+  color: #121214;
+  border: none;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 15px rgba(229, 182, 66, 0.25);
+}
+
+.btn-revenue-primary-gold:hover {
+  background: linear-gradient(135deg, #f7d275 0%, #e8bc4e 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(229, 182, 66, 0.38);
+}
+
+/* ==========================================================================
+   KPI Metric Cards (4 Cards Grid)
+   ========================================================================== */
+.revenue-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.revenue-kpi-card {
+  background: #141418;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  padding: 22px 20px;
+  position: relative;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.revenue-kpi-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(229, 182, 66, 0.3);
+}
+
+.kpi-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.kpi-card-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8e8e93;
+}
+
+.kpi-card-icon {
+  color: #e5b642;
+  font-size: 1.15rem;
+}
+
+.kpi-card-value {
+  font-size: 1.95rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 10px;
+  font-family: 'Inter', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.kpi-card-value.gold-text {
+  color: #f0cc68;
+}
+
+.kpi-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.76rem;
+  margin-top: 10px;
+}
+
+.kpi-subtext {
+  color: #8e8e93;
+}
+
+.kpi-trend-pill {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.kpi-trend-pill.positive {
+  background: rgba(34, 197, 94, 0.15);
+  color: #4ade80;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.kpi-trend-pill.neutral {
+  background: #202028;
+  color: #a1a1aa;
+}
+
+.kpi-yield-bar-wrap {
+  background: #202028;
+  border-radius: 999px;
+  height: 6px;
+  width: 100%;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.kpi-yield-bar-fill {
+  background: linear-gradient(90deg, #f0cc68, #e5b642);
+  height: 100%;
+  border-radius: 999px;
+}
+
+/* ==========================================================================
+   Chart Section: Revenue Trajectory & Forecast
+   ========================================================================== */
+.revenue-chart-card {
+  background: #141418;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 28px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+}
+
+.chart-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.chart-eyebrow {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #c5a059;
+  margin-bottom: 4px;
+}
+
+.chart-title-box h3 {
+  font-family: var(--font-serif, 'Cormorant Garamond', 'Playfair Display', Georgia, serif);
+  font-size: 1.7rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin: 0;
+}
+
+.chart-controls-wrap {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+/* Legend items */
+.chart-legend-wrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #8e8e93;
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.legend-dot.gross {
+  background-color: #f0cc68;
+  box-shadow: 0 0 8px rgba(240, 204, 104, 0.6);
+}
+
+.legend-dot.net {
+  background-color: #a1a1aa;
+}
+
+.legend-dot.apothecary {
+  background-color: #38bdf8;
+}
+
+/* View Mode Toggles */
+.chart-view-toggles {
+  display: flex;
+  background: #1c1c24;
+  border: 1px solid #282834;
+  border-radius: 8px;
+  padding: 3px;
+  gap: 2px;
+}
+
+.chart-view-btn {
+  background: transparent;
+  border: none;
+  color: #8e8e93;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.chart-view-btn:hover {
+  color: #ffffff;
+}
+
+.chart-view-btn.active {
+  background: #f0cc68;
+  color: #121214;
+}
+
+/* SVG Chart Visual Box */
+.chart-svg-container {
+  width: 100%;
+  height: 260px;
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.chart-svg-element {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+/* Peak day floating badge inside chart */
+.peak-day-floating-tag {
+  position: absolute;
+  top: 14px;
+  right: 180px;
+  background: rgba(229, 182, 66, 0.15);
+  border: 1px solid rgba(229, 182, 66, 0.4);
+  color: #f0cc68;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  border-radius: 6px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Three Bottom Intelligence Badges */
+.chart-intelligence-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.intelligence-pill-card {
+  background: #181820;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.intelligence-icon-box {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: rgba(229, 182, 66, 0.12);
+  border: 1px solid rgba(229, 182, 66, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f0cc68;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.intelligence-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8e8e93;
+}
+
+.intelligence-value {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #f3f3f6;
+}
+
+/* ==========================================================================
+   Daily & Monthly Revenue Breakdown & Audit Table
+   ========================================================================== */
+.revenue-audit-section {
+  background: #141418;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 28px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+}
+
+.audit-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.audit-title-box h3 {
+  font-family: var(--font-serif, 'Cormorant Garamond', 'Playfair Display', Georgia, serif);
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin: 0 0 4px;
+}
+
+.audit-subtitle {
+  font-size: 0.8rem;
+  color: #8e8e93;
+  margin: 0;
+}
+
+.audit-controls-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.audit-search-input-wrap {
+  background: #1c1c24;
+  border: 1px solid #282834;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  height: 38px;
+}
+
+.audit-search-input-wrap i {
+  color: #71717a;
+  margin-right: 8px;
+  font-size: 0.85rem;
+}
+
+.audit-search-input-wrap input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #f5f5f7;
+  font-size: 0.8rem;
+  width: 170px;
+}
+
+.audit-select-dropdown {
+  background: #1c1c24;
+  border: 1px solid #282834;
+  color: #d1d1d6;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+}
+
+.audit-select-dropdown:focus {
+  border-color: #e5b642;
+}
+
+/* Custom Table */
+.revenue-table-responsive {
+  overflow-x: auto;
+  margin-bottom: 20px;
+}
+
+.revenue-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.revenue-table thead th {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #71717a;
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  white-space: nowrap;
+}
+
+.revenue-table tbody tr {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  transition: background-color 0.2s ease;
+}
+
+.revenue-table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.revenue-table tbody td {
+  padding: 16px;
+  vertical-align: middle;
+  font-size: 0.84rem;
+}
+
+/* Date & Ledger Index Cell */
+.date-cell-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.date-main-text {
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 0.85rem;
+}
+
+.peak-day-badge {
+  background: rgba(229, 182, 66, 0.2);
+  border: 1px solid rgba(229, 182, 66, 0.4);
+  color: #f0cc68;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.batch-code-text {
+  font-size: 0.72rem;
+  color: #71717a;
+  font-family: monospace;
+  letter-spacing: 0.04em;
+}
+
+/* Yield / Bookings Pill */
+.bookings-yield-pill {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.bookings-capacity-tag {
+  font-size: 0.7rem;
+  color: #8e8e93;
+  margin-left: 4px;
+}
+
+/* Currency Amounts */
+.currency-amount-normal {
+  color: #d1d1d6;
+  font-weight: 500;
+}
+
+.currency-amount-gold {
+  color: #f0cc68;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+/* Audit Status Badges */
+.audit-badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.audit-badge.reconciled {
+  background: rgba(229, 182, 66, 0.15);
+  color: #f0cc68;
+  border: 1px solid rgba(229, 182, 66, 0.35);
+}
+
+.audit-badge.audited {
+  background: rgba(34, 197, 94, 0.15);
+  color: #4ade80;
+  border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+.audit-badge.pending {
+  background: rgba(161, 161, 170, 0.15);
+  color: #d4d4d8;
+  border: 1px solid rgba(161, 161, 170, 0.3);
+}
+
+/* Audit Pagination */
+.audit-pagination-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.78rem;
+  color: #8e8e93;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.crypto-sealed-text {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #71717a;
+  margin-left: 8px;
+}
+
+.revenue-page-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background: #1c1c24;
+  border: 1px solid #282834;
+  color: #a1a1aa;
+  font-size: 0.78rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.revenue-page-btn:hover {
+  color: #ffffff;
+  border-color: rgba(229, 182, 66, 0.3);
+}
+
+.revenue-page-btn.active {
+  background: #f0cc68;
+  color: #121214;
+  border-color: #f0cc68;
+}
+
+/* ==========================================================================
+   Printable / Detailed Fiscal Statement Modal
+   ========================================================================== */
+.statement-modal .modal-content {
+  background-color: #131317;
+  border: 1px solid rgba(229, 182, 66, 0.35);
+  border-radius: 14px;
+  color: #f3f3f6;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85);
+  font-family: 'Inter', 'Montserrat', sans-serif;
+}
+
+.statement-modal .modal-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 20px 24px;
+}
+
+.statement-modal .modal-title {
+  font-family: var(--font-serif, 'Cormorant Garamond', serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.statement-paper-preview {
+  background: #181820;
+  border: 1px solid #282834;
+  border-radius: 10px;
+  padding: 24px;
+  font-size: 0.84rem;
+}
+
+.statement-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.statement-meta-item label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #8e8e93;
+  margin-bottom: 2px;
+}
+
+.statement-meta-item div {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.statement-totals-box {
+  background: #131318;
+  border: 1px solid rgba(229, 182, 66, 0.25);
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 20px;
+}
+
+.statement-total-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 0.82rem;
+}
+
+.statement-total-row.grand-total {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 8px;
+  padding-top: 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #f0cc68;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .revenue-layout-root {
+    flex-direction: column;
+  }
+  .revenue-sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+  .revenue-canvas {
+    padding: 20px 16px;
+  }
+  .revenue-topbar {
+    padding: 0 16px;
+  }
+}

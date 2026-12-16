@@ -1,0 +1,421 @@
+/* ==========================================================================
+   Salon Moods - Client Dossier (Customer Profile) Styles
+   Haute Coiffure Dark Luxury Aesthetic Matching Reference Design
+   ========================================================================== */
+
+.client-dossier-page {
+  background-color: #0d0d0f;
+  min-height: 100vh;
+  color: #f5f5f7;
+  padding: 40px 18px 120px;
+  font-family: var(--font-sans, 'Montserrat', sans-serif);
+}
+
+.dossier-container {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* --- Top Header --- */
+.dossier-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 36px;
+}
+
+.dossier-header-brand {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #c5a059;
+  margin-bottom: 4px;
+}
+
+.dossier-header-title {
+  font-family: var(--font-serif, 'Cormorant Garamond', 'Playfair Display', Georgia, serif);
+  font-size: 2.3rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+
+.dossier-tier-badge {
+  background: rgba(229, 182, 66, 0.12);
+  border: 1px solid rgba(229, 182, 66, 0.4);
+  color: #f0cc68;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 7px 14px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 0 16px rgba(229, 182, 66, 0.12);
+}
+
+/* --- Hero Portrait Card --- */
+.dossier-hero-card {
+  background: #141418;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 20px;
+  padding: 38px 24px;
+  text-align: center;
+  margin-bottom: 40px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.6);
+  position: relative;
+}
+
+.dossier-avatar-wrap {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 18px;
+}
+
+.dossier-avatar-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 22px;
+  object-fit: cover;
+  border: 2px solid #e5b642;
+  box-shadow: 0 6px 25px rgba(229, 182, 66, 0.25);
+  background: #1e1e24;
+}
+
+.dossier-avatar-cam-badge {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  width: 32px;
+  height: 32px;
+  background: #e5b642;
+  color: #121214;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.dossier-avatar-cam-badge:hover {
+  transform: scale(1.1);
+  background: #f7d275;
+}
+
+.dossier-client-name {
+  font-family: var(--font-serif, 'Playfair Display', Georgia, serif);
+  font-size: 1.85rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin: 0 0 6px;
+  letter-spacing: 0.02em;
+}
+
+.dossier-membership-info {
+  font-size: 0.82rem;
+  color: #929298;
+  letter-spacing: 0.04em;
+  margin-bottom: 20px;
+}
+
+.dossier-portrait-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn-dossier-action {
+  background: #1c1c22;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #d1d1d6;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.btn-dossier-action:hover {
+  background: #26262e;
+  color: #ffffff;
+  border-color: rgba(229, 182, 66, 0.35);
+}
+
+.btn-dossier-action.btn-danger-soft:hover {
+  background: rgba(225, 29, 72, 0.15);
+  color: #fda4af;
+  border-color: rgba(225, 29, 72, 0.4);
+}
+
+/* --- Form Sections --- */
+.dossier-section {
+  margin-bottom: 40px;
+}
+
+.dossier-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.dossier-section-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+
+.dossier-section-title i {
+  color: #e5b642;
+  font-size: 1.15rem;
+}
+
+.dossier-pill-tag {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #71717a;
+  background: #19191e;
+  padding: 4px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.dossier-pill-tag.verified {
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.1);
+  border-color: rgba(34, 197, 94, 0.3);
+}
+
+/* --- Field Styling --- */
+.dossier-field {
+  margin-bottom: 20px;
+}
+
+.dossier-field-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.dossier-field-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #9d9da4;
+  margin: 0;
+}
+
+.dossier-field-aside {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #4ade80;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dossier-input-wrapper {
+  background: #15151a;
+  border: 1px solid #282830;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  min-height: 52px;
+  transition: all 0.25s ease;
+}
+
+.dossier-input-wrapper:focus-within {
+  border-color: #e5b642;
+  box-shadow: 0 0 0 3px rgba(229, 182, 66, 0.14);
+  background: #191920;
+}
+
+.dossier-field-icon {
+  color: #71717a;
+  font-size: 1.05rem;
+  margin-right: 12px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.dossier-input-wrapper:focus-within .dossier-field-icon {
+  color: #e5b642;
+}
+
+.dossier-country-code-pill {
+  background: #24242c;
+  color: #e5b642;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin-right: 12px;
+  border: 1px solid rgba(229, 182, 66, 0.2);
+}
+
+.dossier-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #f5f5f7;
+  font-size: 0.92rem;
+  font-family: inherit;
+  width: 100%;
+}
+
+.dossier-input::placeholder {
+  color: #52525b;
+}
+
+.dossier-select {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #f5f5f7;
+  font-size: 0.92rem;
+  font-family: inherit;
+  width: 100%;
+  cursor: pointer;
+}
+
+.dossier-select option {
+  background: #1a1a20;
+  color: #ffffff;
+}
+
+.dossier-textarea-wrapper {
+  background: #15151a;
+  border: 1px solid #282830;
+  border-radius: 10px;
+  padding: 14px 16px;
+  position: relative;
+  transition: all 0.25s ease;
+}
+
+.dossier-textarea-wrapper:focus-within {
+  border-color: #e5b642;
+  box-shadow: 0 0 0 3px rgba(229, 182, 66, 0.14);
+  background: #191920;
+}
+
+.dossier-textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #f5f5f7;
+  font-size: 0.9rem;
+  font-family: inherit;
+  resize: vertical;
+  min-height: 70px;
+  line-height: 1.5;
+}
+
+.dossier-textarea-icon {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  color: #e5b642;
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+/* Toggle password eye */
+.dossier-toggle-eye {
+  background: none;
+  border: none;
+  color: #71717a;
+  cursor: pointer;
+  padding: 4px;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s ease;
+}
+
+.dossier-toggle-eye:hover {
+  color: #e5b642;
+}
+
+/* Action Button */
+.btn-dossier-save {
+  background: linear-gradient(135deg, #f3ca65 0%, #e5b642 100%);
+  color: #121214;
+  border: none;
+  font-weight: 700;
+  font-size: 0.84rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 14px 28px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 6px 20px rgba(229, 182, 66, 0.25);
+  margin-top: 10px;
+}
+
+.btn-dossier-save:hover:not(:disabled) {
+  background: linear-gradient(135deg, #f7d275 0%, #e8bc4e 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 25px rgba(229, 182, 66, 0.38);
+}
+
+.btn-dossier-save:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Alert Notification */
+.dossier-alert {
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-size: 0.84rem;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dossier-alert-success {
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  color: #86efac;
+}
+
+.dossier-alert-danger {
+  background: rgba(225, 29, 72, 0.12);
+  border: 1px solid rgba(225, 29, 72, 0.35);
+  color: #fda4af;
+}
